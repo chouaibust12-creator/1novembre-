@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المكتبة الرقمية - ثورة أول نوفمبر</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .library-page {
+            padding: 100px 0 50px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+        }
+
+        .library-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .library-categories {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            background: white;
+            border: 2px solid #006233;
+            color: #006233;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: bold;
+        }
+
+        .category-btn.active,
+        .category-btn:hover {
+            background: #006233;
+            color: white;
+        }
+
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .book-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 5px solid #D21034;
+            position: relative;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .book-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #006233;
+        }
+
+        .book-title {
+            color: #006233;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .book-author {
+            color: #D21034;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .book-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .book-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .book-pages::before {
+            content: "📄 ";
+        }
+
+        .book-year::before {
+            content: "🗓️ ";
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #006233, #008000);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            transition: all 0.3s;
+        }
+
+        .download-btn:hover {
+            background: linear-gradient(135deg, #004d28, #006400);
+            transform: translateY(-2px);
+        }
+
+        .book-badge {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            background: #D21034;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .search-box {
+            max-width: 500px;
+            margin: 2rem auto;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 1rem 3rem 1rem 1rem;
+            border: 2px solid #006233;
+            border-radius: 25px;
+            font-size: 1rem;
+            background: white;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #006233;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+    🇩🇿 <a href="index.html" style="color: white; text-decoration: none;">ثورة أول نوفمبر</a>
+</div>
+            <ul class="nav-menu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="heroes.html">الأبطال</a></li>
+    <li><a href="timeline.html">الخط الزمني</a></li>
+    <li><a href="gallery.html">المعرض</a></li>
+    <li><a href="library.html" class="active">المكتبة</a></li>
+</ul>
+        </div>
+    </nav>
+
+    <section class="library-page">
+        <div class="container">
+            <div class="library-header">
+                <h1>📚 المكتبة الرقمية</h1>
+                <p class="page-subtitle">مراجع وكتب عن ثورة التحرير الجزائرية</p>
+            </div>
+
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="ابحث في المكتبة...">
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <div class="library-categories">
+                <button class="category-btn active" onclick="filterBooks('all')">الكل</button>
+                <button class="category-btn" onclick="filterBooks('history')">التاريخ</button>
+                <button class="category-btn" onclick="filterBooks('biography')">السير الذاتية</button>
+                <button class="category-btn" onclick="filterBooks('documents')">الوثائق</button>
+                <button class="category-btn" onclick="filterBooks('research')">الأبحاث</button>
+            </div>
+
+            <div class="books-grid">
+                <!-- كتاب 1 -->
+                <div class="book-card" data-category="history">
+                    <div class="book-icon">📖</div>
+                    <h3 class="book-title">ثورة التحرير الجزائرية</h3>
+                    <div class="book-author">د. محمد حربي</div>
+                    <p class="book-description">تحليل شامل لأسباب ومراحل ثورة التحرير من 1954 إلى 1962</p>
+                    <div class="book-meta">
+                        <span class="book-pages">350 صفحة</span>
+                        <span class="book-year">1984</span>
+                    </div>
+                    <button class="download-btn" onclick="downloadBook('ثورة التحرير الجزائرية')">تحميل الكتاب</button>
+                </div>
+
+                <!-- كتاب 2 -->
+                <div class="book-card" data-category="biography">
+                    <div class="book-badge">مميز</div>
+                    <div class="book-icon">👤</div>
+                    <h3 class="book-title">مذكرات العربي بن مهيدي</h3>
+                    <div class="book-author">العربي بن مهيدي</div>
+                    <p class="book-description">مذكرات قائد المنطقة الخامسة وأحد مفجري الثورة</p>
+                    <div class="book-meta">
+                        <span class="book-pages">280 صفحة</span>
+                        <span class="book-year">1963</span>
+                    </div>
+                    <button class="download-btn" onclick="downloadBook('مذكرات العربي بن مهيدي')">تحميل الكتاب</button>
+                </div>
+
+                <!-- كتاب 3 -->
+                <div class="book-card" data-category="documents">
+                    <div class="book-icon">📜</div>
+                    <h3 class="book-title">وثائق الثورة الجزائرية</h3>
+                    <div class="book-author">الأرشيف الوطني</div>
+                    <p class="book-description">مجموعة الوثائق الرسمية والبيانات التاريخية للثورة</p>
+                    <div class="book-meta">
+                        <span class="book-pages">520 صفحة</span>
+                        <span class="book-year">1978</span>
+                    </div>
+                    <button class="download-btn" onclick="downloadBook('وثائق الثورة الجزائرية')">تحميل الكتاب</button>
+                </div>
+
+                <!-- كتاب 4 -->
+                <div class="book-card" data-category="research">
+                    <div class="book-icon">🔬</div>
+                    <h3 class="book-title">استراتيجيات الكفاح المسلح</h3>
+                    <div class="book-author">د. أحمد بن بلة</div>
+                    <p class="book-description">دراسة تحليلية للاستراتيجيات العسكرية في حرب التحرير</p>
+                    <div class="book-meta">
+                        <span class="book-pages">410 صفحة</span>
+                        <span class="book-year">1992</span>
+                    </div>
+                    <button class="download-btn" onclick="downloadBook('استراتيجيات الكفاح المسلح')">تحميل الكتاب</button>
+                </div>
+
+                <!-- كتاب 5 -->
+                <div class="book-card" data-category="history">
+                    <div class="book-icon">📚</div>
+                    <h3 class="book-title">تاريخ الجزائر المعاصر</h3>
+                    <div class="book-author">د. أبو القاسم سعد الله</div>
+                    <p class="book-description">سرد تاريخي شامل للفترة من 1830 إلى 1962</p>
+                    <div class="book-meta">
+                        <span class="book-pages">680 صفحة</span>
+                        <span class="book-year">1998</span>
+                    </div>
+                    <button class="download-btn" onclick="downloadBook('تاريخ الجزائر المعاصر')">تحميل الكتاب</button>
+                </div>
+
+                <!-- كتاب 6 -->
+                <div class="book-card" data-category="biography">
+                    <div class="book-badge">جديد</div>
+                    <div class="book-icon">🎖️</div>
+                    <h3 class="book-title">أبطال الثورة: قصص شخصية</h3>
+                    <div class="book-author">مجموعة مؤلفين</div>
+                    <p class="book-description">سير ذاتية لـ50 من أبرز شخصيات الثورة التحريرية</p>
+                    <div class="book-meta">
+                        <span class="book-pages">380 صفحة</span>
+                        <span class="book-year">2020</span>
+                    </div>
+                    <button class="download-btn" onclick="downloadBook('أبطال الثورة')">تحميل الكتاب</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Ⓤ المكتبة الرقمية - موقع إحياء لذكرى ثورة أول نوفمبر 1954</p>
+        </div>
+    </footer>
+
+    <script>
+        // تصفية الكتب حسب التصنيف
+        function filterBooks(category) {
+            const books = document.querySelectorAll('.book-card');
+            const buttons = document.querySelectorAll('.category-btn');
+            
+            // تحديث الأزرار النشطة
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent.includes(getCategoryName(category))) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // تصفية الكتب
+            books.forEach(book => {
+                if (category === 'all' || book.dataset.category === category) {
+                    book.style.display = 'block';
+                } else {
+                    book.style.display = 'none';
+                }
+            });
+        }
+        
+        function getCategoryName(category) {
+            const names = {
+                'all': 'الكل',
+                'history': 'التاريخ',
+                'biography': 'السير الذاتية',
+                'documents': 'الوثائق',
+                'research': 'الأبحاث'
+            };
+            return names[category];
+        }
+        
+        // محاكاة تحميل الكتاب
+        function downloadBook(bookTitle) {
+            alert(`سيبدأ تحميل الكتاب: "${bookTitle}"\n\nهذه نسخة تجريبية. في النسخة الكاملة سيكون التحميل فعلياً.`);
+        }
+        
+        // البحث في المكتبة
+        document.querySelector('.search-input').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const books = document.querySelectorAll('.book-card');
+            
+            books.forEach(book => {
+                const title = book.querySelector('.book-title').textContent.toLowerCase();
+                const author = book.querySelector('.book-author').textContent.toLowerCase();
+                const description = book.querySelector('.book-description').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || author.includes(searchTerm) || description.includes(searchTerm)) {
+                    book.style.display = 'block';
+                } else {
+                    book.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

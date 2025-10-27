@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثورة التحرير الجزائرية - 1 نوفمبر 1954</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                🇩🇿 <strong>ثورة أول نوفمبر</strong>
+            </div>
+            <ul class="nav-menu">
+    <li><a href="index.html" class="active">الرئيسية</a></li>
+    <li><a href="heroes.html">الأبطال</a></li>
+    <li><a href="timeline.html">الخط الزمني</a></li>
+    <li><a href="gallery.html">المعرض</a></li>
+    <li><a href="library.html">المكتبة</a></li>
+</ul>
+        </div>
+    </nav>
+
+    <!-- قسم البطل -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>ثورة أول نوفمبر 1954</h1>
+            <p>ذكرى اندلاع ثورة التحرير الجزائرية المجيدة</p>
+            <button class="cta-button" onclick="scrollToSection('about')">
+                ابدأ الرحلة التاريخية
+            </button>
+        </div>
+    </section>
+
+    <!-- قسم عن الثورة -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>ثورة التحرير الجزائرية</h2>
+            <div class="content-box">
+                <p>
+                    في ليلة الأول من نوفمبر 1954، انطلقت الشرارة الأولى لثورة التحرير 
+                    التي استمرت سبع سنوات ونصف من الكفاح المسلح، وانتهت باستقلال الجزائر 
+                    في 5 يوليو 1962.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأبطال -->
+    <section id="heroes" class="heroes">
+        <div class="container">
+            <h2>أبطال الثورة</h2>
+            <div class="heroes-grid">
+                <div class="hero-card">
+                    <h3>مصطفى بن بولعيد</h3>
+                    <p>قائد المنطقة الأولى - الأوراس</p>
+                </div>
+                <div class="hero-card">
+                    <h3>العربي بن مهيدي</h3>
+                    <p>قائد المنطقة الخامسة - وهران</p>
+                </div>
+                <div class="hero-card">
+                    <h3>كريم بلقاسم</h3>
+                    <p>عضو مجموعة 22 وقائد المنطقة الثالثة</p>
+                </div>
+            </div>
+        </div>
+<div class="heroes-grid">
+    <div class="hero-card">
+        <h3>مصطفى بن بولعيد</h3>
+        <p>قائد المنطقة الأولى - الأوراس</p>
+        <small>أشرف على انطلاق الثورة</small>
+    </div>
+    <div class="hero-card">
+        <h3>العربي بن مهيدي</h3>
+        <p>قائد المنطقة الخامسة - وهران</p>
+        <small>استشهد تحت التعذيب</small>
+    </div>
+    <div class="hero-card">
+        <h3>كريم بلقاسم</h3>
+        <p>عضو مجموعة 22 وقائد المنطقة الثالثة</p>
+        <small>من منظري الثورة</small>
+    </div>
+    <div class="hero-card">
+        <h3>ديدوش مراد</h3>
+        <p>قائد المنطقة الثانية - الشمال القبلي</p>
+        <small>استشهد في 1955</small>
+    </div>
+    <div class="hero-card">
+        <h3>رابح بيطاط</h3>
+        <p>قائد المنطقة الرابعة - الجزائر</p>
+        <small>أحد مفجري الثورة</small>
+    </div>
+    <div class="hero-card">
+        <h3>محمد بوضياف</h3>
+        <p>عضو مجموعة 22</p>
+        <small>أحد مؤسسي الثورة</small>
+    </div>
+</div>
+    </section>
+
+    <!-- قسم الخط الزمني -->
+    <<section id="timeline" class="timeline">
+    <div class="container">
+        <h2>الخط الزمني للثورة</h2>
+        <div class="timeline-container">
+            <div class="timeline-item">
+                <div class="timeline-date">نوفمبر 1954</div>
+                <div class="timeline-content">
+                    <h3>انطلاق الثورة</h3>
+                    <p>30 هجوماً متزامناً عبر التراب الوطني</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">أغسطس 1956</div>
+                <div class="timeline-content">
+                    <h3>مؤتمر الصومام</h3>
+                    <p>إعادة تنظيم جيش التحرير الوطني</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">مارس 1962</div>
+                <div class="timeline-content">
+                    <h3>اتفاقيات إيفيان</h3>
+                    <p>توقيع اتفاقية وقف إطلاق النار</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">يوليو 1962</div>
+                <div class="timeline-content">
+                    <h3>الإستقلال</h3>
+                    <p>الإعلان الرسمي عن استقلال الجزائر</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>Ⓤ موقع إحياء لذكرى ثورة أول نوفمبر 1954</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

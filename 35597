@@ -1,0 +1,380 @@
+/* الأساسيات */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f8f9fa;
+    direction: rtl;
+}
+
+/* شريط التنقل */
+.navbar {
+    background: linear-gradient(135deg, #006233 0%, #FFFFFF 50%, #D21034 100%);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.nav-logo {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.nav-menu a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* قسم البطل */
+.hero {
+    background: linear-gradient(45deg, 
+        #006233 0%, 
+        #D21034 50%, 
+        #FFFFFF 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 60px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.cta-button {
+    background: #FFD700;
+    color: #006233;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+}
+
+.cta-button:hover {
+    background: #FFC400;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* الأقسام العامة */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+section {
+    padding: 5rem 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    color: #006233;
+}
+
+/* قسم عن الثورة */
+.about {
+    background: white;
+}
+
+.content-box {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 10px;
+    border-right: 4px solid #D21034;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* قسم الأبطال */
+.heroes {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.heroes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.hero-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    border-top: 4px solid #006233;
+}
+
+.hero-card:hover {
+    transform: translateY(-5px);
+}
+
+.hero-card h3 {
+    color: #D21034;
+    margin-bottom: 1rem;
+}
+
+.hero-card p {
+    color: #666;
+}
+
+/* الخط الزمني */
+.timeline {
+    background: white;
+}
+
+.timeline-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 3rem;
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-right: 4px solid #006233;
+}
+
+.timeline-date {
+    background: #D21034;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-left: 1rem;
+    flex-shrink: 0;
+}
+
+.timeline-content {
+    flex-grow: 1;
+}
+
+.timeline-content h3 {
+    color: #006233;
+    margin-bottom: 0.5rem;
+}
+
+/* الفوتر */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* التجاوب مع الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .nav-menu {
+        gap: 1rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .timeline-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .timeline-date {
+        margin-left: 0;
+        margin-bottom: 1rem;
+    }
+}
+/* تأثيرات إضافية */
+.hero-card small {
+    color: #888;
+    font-style: italic;
+    display: block;
+    margin-top: 0.5rem;
+}
+
+/* تحسين التنقل */
+.nav-menu a.active {
+    background: rgba(255,255,255,0.3);
+    font-weight: bold;
+}
+
+/* تأثيرات الحركة */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-card, .timeline-item {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.hero-card:nth-child(2) { animation-delay: 0.2s; }
+.hero-card:nth-child(3) { animation-delay: 0.4s; }
+.hero-card:nth-child(4) { animation-delay: 0.6s; }
+/* تصميم صفحة الأبطال */
+.heroes-page {
+    padding: 100px 0 50px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    min-height: 100vh;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+}
+
+.hero-role {
+    color: #D21034;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.hero-bio {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* تصميم صفحة الخط الزمني */
+.timeline-page {
+    padding: 100px 0 50px;
+    background: white;
+    min-height: 100vh;
+}
+
+.timeline-full {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-year {
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-right: 5px solid #006233;
+}
+
+.timeline-year h2 {
+    color: #D21034;
+    text-align: right;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-events {
+    margin-right: 2rem;
+}
+
+.event {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border-right: 3px solid #FFD700;
+}
+
+.event h3 {
+    color: #006233;
+    margin-bottom: 0.5rem;
+}
+
+/* الرابط النشط في التنقل */
+.nav-menu a.active {
+    background: rgba(255,255,255,0.3);
+    font-weight: bold;
+}
+/* تصميم صفحة المعرض */
+.gallery-page {
+    padding: 100px 0 50px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    min-height: 100vh;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.gallery-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.image-placeholder {
+    background: #ddd;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    color: #666;
+}

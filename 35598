@@ -1,0 +1,71 @@
+// دالة للتنقل السلس
+function scrollToSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    if (section) {
+        const offsetTop = section.offsetTop - 80;
+        window.scrollTo({
+            top: offsetTop,
+            behavior: 'smooth'
+        });
+        
+        // تحديد الرابط النشط
+        setActiveNavLink(sectionId);
+    }
+}
+
+// تحديد الرابط النشط
+function setActiveNavLink(sectionId) {
+    const navLinks = document.querySelectorAll('.nav-menu a');
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${sectionId}`) {
+            link.classList.add('active');
+        }
+    });
+}
+
+// تفعيل عند تحميل الصفحة
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('موقع ثورة التحرير الجزائرية جاهز! 🇩🇿');
+    
+    // إضافة حدث النقر لروابط التنقل
+    const navLinks = document.querySelectorAll('.nav-menu a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const sectionId = this.getAttribute('href').substring(1);
+            scrollToSection(sectionId);
+        });
+    });
+    
+    // تأثير التمرير لشريط التنقل
+    window.addEventListener('scroll', function() {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 100) {
+            navbar.style.background = 'linear-gradient(135deg, #006233 0%, #D21034 100%)';
+            navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.15)';
+        } else {
+            navbar.style.background = 'linear-gradient(135deg, #006233 0%, #FFFFFF 50%, #D21034 100%)';
+            navbar.style.boxShadow = '0 2px 15px rgba(0,0,0,0.1)';
+        }
+        
+        // تحديد القسم النشط تلقائياً
+        updateActiveSection();
+    });
+    
+    // تحديد القسم النشط أثناء التمرير
+    function updateActiveSection() {
+        const sections = document.querySelectorAll('section');
+        const scrollY = window.pageYOffset;
+        
+        sections.forEach(section => {
+            const sectionHeight = section.offsetHeight;
+            const sectionTop = section.offsetTop - 100;
+            const sectionId = section.getAttribute('id');
+            
+            if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                setActiveNavLink(sectionId);
+            }
+        });
+    }
+}); 

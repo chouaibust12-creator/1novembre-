@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الصور - ثورة أول نوفمبر</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-page {
+            padding: 100px 0 50px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            border-color: #006233;
+        }
+
+        .gallery-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 3px solid #D21034;
+        }
+
+        .gallery-caption {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .gallery-caption h3 {
+            color: #006233;
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+        }
+
+        .gallery-caption p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .image-loading {
+            background: linear-gradient(135deg, #006233, #D21034);
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+    🇩🇿 <a href="index.html" style="color: white; text-decoration: none;">ثورة أول نوفمبر</a>
+</div>
+            <ul class="nav-menu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="heroes.html">الأبطال</a></li>
+    <li><a href="timeline.html">الخط الزمني</a></li>
+    <li><a href="gallery.html" class="active">المعرض</a></li>
+    <li><a href="library.html">المكتبة</a></li>
+</ul>
+        </div>
+    </nav>
+
+    <section class="gallery-page">
+        <div class="container">
+            <h1>🖼️ معرض الصور التاريخية</h1>
+            <p class="page-subtitle">لحظات خالدة من كفاح الشعب الجزائري</p>
+            
+            <div class="gallery-grid">
+                <!-- الصورة 1 - بيان أول نوفمبر -->
+                <div class="gallery-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ar/0/0f/بيان_أول_نوفمبر.jpg" 
+                         alt="بيان أول نوفمبر" 
+                         class="gallery-image"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-loading" style="display: none;">
+                        📜 بيان أول نوفمبر
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>البيان التاريخي</h3>
+                        <p>بيان أول نوفمبر 1954 - وثيقة انطلاق الثورة التحريرية</p>
+                    </div>
+                </div>
+                
+                <!-- الصورة 2 - العلم الجزائري -->
+                <div class="gallery-item">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Flag_of_Algeria.svg"
+                         alt="العلم الجزائري" 
+                         class="gallery-image"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-loading" style="display: none;">
+                        🇩🇿 العلم الوطني
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>العلم الجزائري</h3>
+                        <p>رمز السيادة والحرية الذي رفع خلال ثورة التحرير</p>
+                    </div>
+                </div>
+                
+                <!-- الصورة 3 - شهداء الثورة -->
+                <div class="gallery-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Algerian_war_martyrs.jpg" 
+                         alt="شهداء الثورة" 
+                         class="gallery-image"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-loading" style="display: none;">
+                        ✊ شهداء الثورة
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>شهداء الثورة</h3>
+                        <p>أبطال ضحوا بأرواحهم من أجل استقلال الجزائر</p>
+                    </div>
+                </div>
+                
+                <!-- الصورة 4 - مجاهدين -->
+                <div class="gallery-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Algerian_soldiers_1962.jpg" 
+                         alt="المجاهدين" 
+                         class="gallery-image"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-loading" style="display: none;">
+                        ⚔️ مجاهدي الثورة
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>جيش التحرير</h3>
+                        <p>مجاهدو جيش التحرير الوطني خلال سنوات الكفاح</p>
+                    </div>
+                </div>
+
+                <!-- الصورة 5 - مصطفى بن بولعيد -->
+                <div class="gallery-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ar/6/6b/Mustapha_Ben_Boulaïd.jpg" 
+                         alt="مصطفى بن بولعيد" 
+                         class="gallery-image"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-loading" style="display: none;">
+                        🎖️ مصطفى بن بولعيد
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>مصطفى بن بولعيد</h3>
+                        <p>قائد المنطقة الأولى - أوراس النمامشة</p>
+                    </div>
+                </div>
+
+                <!-- الصورة 6 - العربي بن مهيدي -->
+                <div class="gallery-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ar/a/a6/Larbi_Ben_M%27hidi.jpg" 
+                         alt="العربي بن مهيدي" 
+                         class="gallery-image"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-loading" style="display: none;">
+                        🎖️ العربي بن مهيدي
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>العربي بن مهيدي</h3>
+                        <p>قائد المنطقة الخامسة - وهران</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Ⓤ موقع إحياء لذكرى ثورة أول نوفمبر 1954</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخط الزمني - ثورة أول نوفمبر</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+    🇩🇿 <a href="index.html" style="color: white; text-decoration: none;">ثورة أول نوفمبر</a>
+</div>
+           <ul class="nav-menu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="heroes.html">الأبطال</a></li>
+    <li><a href="timeline.html" class="active">الخط الزمني</a></li>
+    <li><a href="gallery.html">المعرض</a></li>
+    <li><a href="library.html">المكتبة</a></li>
+</ul>
+        </div>
+    </nav>
+
+    <section class="timeline-page">
+        <div class="container">
+            <h1>الخط الزمني لثورة التحرير</h1>
+            
+            <div class="timeline-full">
+                <div class="timeline-year">
+                    <h2>1954</h2>
+                    <div class="timeline-events">
+                        <div class="event">
+                            <h3>ليلة 1 نوفمبر</h3>
+                            <p>انطلاق الثورة بـ30 هجوماً متزامناً عبر التراب الوطني</p>
+                        </div>
+                        <div class="event">
+                            <h3>بيان أول نوفمبر</h3>
+                            <p>الإعلان عن أهداف الثورة ومبادئها</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-year">
+                    <h2>1956</h2>
+                    <div class="timeline-events">
+                        <div class="event">
+                            <h3>مؤتمر الصومام</h3>
+                            <p>20 أغسطس - إعادة تنظيم جيش التحرير الوطني</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-year">
+                    <h2>1962</h2>
+                    <div class="timeline-events">
+                        <div class="event">
+                            <h3>اتفاقيات إيفيان</h3>
+                            <p>18 مارس - توقيع اتفاقية وقف إطلاق النار</p>
+                        </div>
+                        <div class="event">
+                            <h3>الإستقلال</h3>
+                            <p>5 يوليو - الإعلان الرسمي عن استقلال الجزائر</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Ⓤ موقع إحياء لذكرى ثورة أول نوفمبر 1954</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

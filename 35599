@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أبطال الثورة - ثورة أول نوفمبر</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+    🇩🇿 <a href="index.html" style="color: white; text-decoration: none;">ثورة أول نوفمبر</a>
+</div>
+            <ul class="nav-menu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="heroes.html" class="active">الأبطال</a></li>
+    <li><a href="timeline.html">الخط الزمني</a></li>
+    <li><a href="gallery.html">المعرض</a></li>
+    <li><a href="library.html">المكتبة</a></li>
+</ul>
+        </div>
+    </nav>
+
+    <section class="heroes-page">
+        <div class="container">
+            <h1>أبطال ثورة التحرير</h1>
+            <p class="page-subtitle">شهداء صنعوا تاريخ الجزائر</p>
+            
+            <div class="heroes-grid">
+                <div class="hero-card">
+                    <h3>مصطفى بن بولعيد</h3>
+                    <p class="hero-role">قائد المنطقة الأولى - الأوراس</p>
+                    <p class="hero-bio">أشرف على انطلاق الثورة في منطقة الأوراس، استشهد عام 1956</p>
+                </div>
+                
+                <div class="hero-card">
+                    <h3>العربي بن مهيدي</h3>
+                    <p class="hero-role">قائد المنطقة الخامسة - وهران</p>
+                    <p class="hero-bio">منظم مؤتمر الصومام، استشهد تحت التعذيب عام 1957</p>
+                </div>
+                
+                <div class="hero-card">
+                    <h3>ديدوش مراد</h3>
+                    <p class="hero-role">قائد المنطقة الثانية - الشمال القبلي</p>
+                    <p class="hero-bio">أحد مفجري الثورة، استشهد في 18 يناير 1955</p>
+                </div>
+                
+                <div class="hero-card">
+                    <h3>كريم بلقاسم</h3>
+                    <p class="hero-role">قائد المنطقة الثالثة - القبائل</p>
+                    <p class="hero-bio">عضو مجموعة الـ22، وقائد المنطقة الثالثة</p>
+                </div>
+                
+                <div class="hero-card">
+                    <h3>رابح بيطاط</h3>
+                    <p class="hero-role">قائد المنطقة الرابعة - الجزائر</p>
+                    <p class="hero-bio">أحد مؤسسي الثورة، اعتقل في 1955</p>
+                </div>
+                
+                <div class="hero-card">
+                    <h3>محمد بوضياف</h3>
+                    <p class="hero-role">عضو مجموعة الـ22</p>
+                    <p class="hero-bio">أحد مفجري الثورة وأعضاء الوفد الخارجي</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Ⓤ موقع إحياء لذكرى ثورة أول نوفمبر 1954</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
